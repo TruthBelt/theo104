@@ -434,4 +434,7 @@ a.mod:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
   .has-photo .s-quote + :is(.s-text:not(.s-cite), .s-end, .s-mid) { padding-top: 1.4cqw; }
   .has-photo .s-quote + .s-rows { padding-top: 0; }
   .s-mid.quotes { gap: 3cqw; }
+  /* And the reverse: a lead or text line right above a quotation sat flush on it (15 Module 7 slides, 30 in
+     Modules 1–6). 2.4cqw (about 26 px) sets the quotation apart without loosening the slide (Kent, 11/30/2026). */
+  :is(.s-lead, .s-text:not(.s-cite)) + :is(.s-quote, .s-mid.quotes) { margin-top: 2.4cqw; }
 }
